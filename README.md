@@ -1,13 +1,5 @@
 # Trigonometry Lab
 
-From the project folder, install Pygame Community Edition and start the demo.
-
-```bash
-python3 -m pip install --only-binary=:all: -r requirements.txt
-python3 main.py
-```
-
-The package is called `pygame-ce` and the Python import is `pygame`.
 
 Press **1–6** to switch between tasks. Change `ORBIT_RADIUS`, `SQUARE_SIZE` or `WAVE_DISTANCE` at the top of `main.py` to change the distances in pixels. The angles are in radians.
 
